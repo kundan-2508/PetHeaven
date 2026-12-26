@@ -402,13 +402,9 @@ export default function Home() {
               <h2 className="text-4xl lg:text-5xl font-extrabold text-[var(--text)] mb-6">
                 This Is Our Passion, Not a Business 💖
               </h2>
-              <p className="text-lg text-[var(--text-light)] mb-6">
+              <p className="text-lg text-[var(--text-light)] mb-8">
                 We&apos;re not running a commercial pet boarding facility — we&apos;re pet lovers based in <strong>Bangalore</strong> who opened our hearts and home
                 to furry friends who need a loving place to stay. Every pet that comes to us becomes part of our family.
-              </p>
-              <p className="text-lg text-[var(--text-light)] mb-8">
-                The small fee we charge simply helps cover food, supplies, and care essentials. Our real reward?
-                Seeing happy, wagging tails and knowing your beloved pets are safe, loved, and having the best time! 🐾
               </p>
               <div className="flex flex-wrap gap-4 justify-center lg:justify-start">
                 <div className="flex items-center gap-2 bg-[var(--background)] px-4 py-2 rounded-full">
@@ -429,6 +425,242 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Instagram Section */}
+      <section className="py-20 px-4 bg-gradient-to-b from-[var(--background)] to-[var(--secondary)]/20 relative overflow-hidden">
+        <div className="absolute top-10 left-5 text-5xl animate-float opacity-20">💖</div>
+        <div className="absolute top-32 right-8 text-4xl animate-float opacity-30" style={{ animationDelay: "0.5s" }}>🐾</div>
+        <div className="absolute bottom-10 right-16 text-5xl animate-float opacity-20" style={{ animationDelay: "1.5s" }}>✨</div>
+
+        <div className="max-w-4xl mx-auto relative z-10">
+          <div className="flex flex-col lg:flex-row items-center gap-12">
+            {/* Cute Illustration Side */}
+            <div className="flex-1 flex justify-center">
+              <div className="relative">
+                {/* Phone mockup with Instagram */}
+                <div className="w-64 h-80 bg-white rounded-[2.5rem] shadow-2xl p-3 relative">
+                  <div className="absolute top-6 left-1/2 -translate-x-1/2 w-16 h-1.5 bg-gray-200 rounded-full"></div>
+                  <div className="w-full h-full bg-gradient-to-br from-[#833ab4] via-[#fd1d1d] to-[#fcb045] rounded-[2rem] flex flex-col items-center justify-center p-6">
+                    <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-4 shadow-lg">
+                      <span className="text-4xl">🐕</span>
+                    </div>
+                    <p className="text-white font-bold text-lg mb-1">@petheaven.blr</p>
+                    <p className="text-white/80 text-sm mb-4">Pet Boarding Bangalore</p>
+                    <div className="flex gap-4 text-white text-center text-xs">
+                      <div>
+                        <span className="block font-bold text-lg">70+</span>
+                        <span className="opacity-80">Posts</span>
+                      </div>
+                      <div>
+                        <span className="block font-bold text-lg">1K+</span>
+                        <span className="opacity-80">Followers</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                {/* Floating elements around phone */}
+                <div className="absolute -top-4 -left-6 bg-white p-3 rounded-2xl shadow-lg animate-bounce-soft">
+                  <span className="text-2xl">🐱</span>
+                </div>
+                <div className="absolute -bottom-2 -right-6 bg-white p-3 rounded-2xl shadow-lg animate-bounce-soft" style={{ animationDelay: "0.5s" }}>
+                  <span className="text-2xl">📸</span>
+                </div>
+                <div className="absolute top-1/2 -right-10 bg-[var(--primary)] p-2 rounded-full shadow-lg animate-heartbeat">
+                  <HeartIcon className="w-5 h-5 text-white" />
+                </div>
+              </div>
+            </div>
+
+            {/* Content Side */}
+            <div className="flex-1 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-md mb-6">
+                <span className="text-xl">📷</span>
+                <span className="text-sm font-bold text-[var(--primary)] uppercase tracking-wider">Follow Us</span>
+              </div>
+              <h2 className="text-4xl lg:text-5xl font-extrabold text-[var(--text)] mb-4">
+                Daily Cuteness on Instagram! 🥰
+              </h2>
+              <p className="text-lg text-[var(--text-light)] mb-6">
+                Get your daily dose of adorable! We share behind-the-scenes cuddles, playtime videos, happy tail wags, and all the fluffy moments.
+              </p>
+
+              {/* What we post */}
+              <div className="flex flex-wrap gap-3 mb-8 justify-center lg:justify-start">
+                {["🎬 Playtime Videos", "😴 Nap Cuddles", "🍖 Treat Time", "🐾 Daily Updates"].map((item, i) => (
+                  <span key={i} className="bg-white px-4 py-2 rounded-full text-sm font-medium text-[var(--text)] shadow-sm">
+                    {item}
+                  </span>
+                ))}
+              </div>
+
+              <a
+                href="https://instagram.com/petheaven.blr"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-3 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-lg"
+              >
+                <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+                <span>Follow @petheaven.blr</span>
+              </a>
+
+              <p className="text-sm text-[var(--text-light)] mt-6">
+                Tag us with <span className="font-bold text-[var(--primary)]">#PetHeavenBLR</span> to get featured! ✨
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Pet Heaven Section */}
+      <section className="py-20 px-4 bg-white">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <div className="inline-flex items-center gap-2 mb-4">
+              <span className="text-2xl">💕</span>
+              <span className="text-sm font-bold text-[var(--primary)] uppercase tracking-wider">Why Us</span>
+              <span className="text-2xl">💕</span>
+            </div>
+            <h2 className="text-4xl lg:text-5xl font-extrabold text-[var(--text)] mb-4">
+              Why Choose Pet Heaven? 🏠
+            </h2>
+            <p className="text-lg text-[var(--text-light)] max-w-2xl mx-auto">
+              We&apos;re not just a pet boarding service — we&apos;re a family that treats your furry babies as our own!
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              {
+                icon: "🏡",
+                title: "Home, Not a Facility",
+                description: "Your pet stays in a real home environment, not a cold cage. Cozy beds, comfy spaces, and lots of love!",
+                color: "var(--primary)",
+              },
+              {
+                icon: "👨‍👩‍👧",
+                title: "Personal Attention",
+                description: "We limit the number of pets we host so every furry guest gets individual care and cuddles.",
+                color: "var(--secondary)",
+              },
+              {
+                icon: "📱",
+                title: "Daily Updates",
+                description: "Miss your pet? Get photos and videos every day so you know they're having the best time!",
+                color: "var(--accent)",
+              },
+              {
+                icon: "🩺",
+                title: "Health First",
+                description: "We handle medications, special diets, and have vet partnerships for any emergencies.",
+                color: "var(--primary)",
+              },
+              {
+                icon: "🌙",
+                title: "24/7 Supervision",
+                description: "Your pet is never alone. We're here round the clock for cuddles, care, and comfort.",
+                color: "var(--secondary)",
+              },
+              {
+                icon: "💰",
+                title: "Affordable Love",
+                description: "We're not in it for profit — just covering basics so your pet gets the care they deserve.",
+                color: "var(--accent)",
+              },
+            ].map((item, index) => (
+              <div key={index} className="flex gap-4 p-6 rounded-2xl bg-[var(--background)] hover:shadow-lg transition-shadow">
+                <div
+                  className="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl flex-shrink-0"
+                  style={{ backgroundColor: item.color + "30" }}
+                >
+                  {item.icon}
+                </div>
+                <div>
+                  <h3 className="text-lg font-bold text-[var(--text)] mb-1">{item.title}</h3>
+                  <p className="text-sm text-[var(--text-light)]">{item.description}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="py-20 px-4 bg-[var(--background-alt)] paw-pattern relative overflow-hidden">
+        <div className="absolute top-10 right-10 text-4xl animate-float opacity-20">❓</div>
+        <div className="absolute bottom-10 left-10 text-4xl animate-float opacity-20" style={{ animationDelay: "1s" }}>🐾</div>
+
+        <div className="max-w-3xl mx-auto relative z-10">
+          <div className="text-center mb-12">
+            <div className="inline-flex items-center gap-2 mb-4">
+              <span className="text-2xl">🤔</span>
+              <span className="text-sm font-bold text-[var(--primary)] uppercase tracking-wider">Got Questions?</span>
+              <span className="text-2xl">🤔</span>
+            </div>
+            <h2 className="text-4xl lg:text-5xl font-extrabold text-[var(--text)] mb-4">
+              Frequently Asked Questions 📋
+            </h2>
+            <p className="text-lg text-[var(--text-light)]">
+              Everything you need to know before your pet&apos;s stay!
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            {[
+              {
+                q: "What should I bring for my pet's stay?",
+                a: "Just bring their regular food (if they have a specific diet), any medications, and their favorite toy or blanket for comfort. We provide beds, bowls, and lots of love! 🧸",
+                icon: "🎒",
+              },
+              {
+                q: "How many pets do you host at a time?",
+                a: "We keep it small and cozy! We limit the number of pets to ensure everyone gets personal attention and care. Your fur baby won't feel lost in a crowd. 🏠",
+                icon: "🐕",
+              },
+              {
+                q: "Do you accept all breeds and sizes?",
+                a: "Yes! From tiny Chihuahuas to gentle giants, and from playful kittens to senior cats — all well-behaved pets are welcome. We just ask that they're vaccinated and friendly. 🐾",
+                icon: "🐈",
+              },
+              {
+                q: "What if my pet has medical needs?",
+                a: "No worries! We're experienced with giving medications and following special care routines. Just let us know the details, and we'll take care of it like our own. 💊",
+                icon: "🩺",
+              },
+              {
+                q: "Can I visit before booking?",
+                a: "Absolutely! We encourage pet parents to visit first. Meet us, see the space, and let your pet sniff around. It helps them feel comfortable during their stay! 👋",
+                icon: "🏡",
+              },
+              {
+                q: "What's your cancellation policy?",
+                a: "We understand plans change! Just let us know 24 hours in advance, and there's no cancellation fee. We're flexible because life happens. 📅",
+                icon: "✅",
+              },
+            ].map((faq, index) => (
+              <details key={index} className="group bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                <summary className="flex items-center gap-4 p-5 cursor-pointer list-none">
+                  <span className="text-2xl">{faq.icon}</span>
+                  <span className="flex-1 font-bold text-[var(--text)]">{faq.q}</span>
+                  <span className="text-2xl text-[var(--primary)] group-open:rotate-45 transition-transform">+</span>
+                </summary>
+                <div className="px-5 pb-5 pt-0 ml-12 text-[var(--text-light)]">
+                  {faq.a}
+                </div>
+              </details>
+            ))}
+          </div>
+
+          <div className="text-center mt-10">
+            <p className="text-[var(--text-light)] mb-4">Still have questions?</p>
+            <Link href="/book" className="btn-secondary inline-flex items-center gap-2">
+              <span>Get in Touch</span>
+              <span>💬</span>
+            </Link>
           </div>
         </div>
       </section>
@@ -459,6 +691,17 @@ export default function Home() {
               <a href="#services" className="hover:text-[var(--primary)] transition-colors">Services</a>
               <a href="#pricing" className="hover:text-[var(--primary)] transition-colors">Pricing</a>
               <a href="#about" className="hover:text-[var(--primary)] transition-colors">About</a>
+              <a
+                href="https://instagram.com/petheaven.blr"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white px-4 py-2 rounded-full font-semibold hover:scale-105 transition-transform"
+              >
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+                @petheaven.blr
+              </a>
             </div>
             <div className="flex flex-col items-center gap-2 text-white/60 text-sm">
               <div className="flex items-center gap-2">
