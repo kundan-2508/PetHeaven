@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 function PawIcon({ className = "" }: { className?: string }) {
   return (
@@ -76,10 +77,9 @@ export default function Home() {
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[var(--background)]/90 backdrop-blur-md border-b border-[var(--primary)]/20">
         <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <PawIcon className="w-8 h-8 text-[var(--primary)]" />
-            <span className="text-2xl font-bold text-[var(--text)]">Pet Heaven</span>
-          </div>
+          <Link href="/" className="flex items-center">
+            <Image src="/logo.png" alt="Pet Heaven" width={140} height={56} className="h-14 w-auto" />
+          </Link>
           <div className="hidden md:flex items-center gap-8">
             <a href="#services" className="text-[var(--text)] hover:text-[var(--primary)] transition-colors font-semibold">Services</a>
             <a href="#pricing" className="text-[var(--text)] hover:text-[var(--primary)] transition-colors font-semibold">Pricing</a>
@@ -251,7 +251,7 @@ export default function Home() {
                 ))}
               </ul>
               <Link
-                href="/book"
+                href="/book?pet=cat"
                 className="block text-center py-3 rounded-full font-bold transition-all hover:scale-105 bg-[var(--accent)] text-white"
               >
                 Book Now
@@ -267,19 +267,9 @@ export default function Home() {
                 <span className="text-3xl">🐕</span>
               </div>
               <h3 className="text-2xl font-bold text-[var(--text)] mb-2">Dog Boarding</h3>
-              <div className="mb-4 space-y-1">
-                <div className="flex items-center justify-between">
-                  <span className="text-[var(--text-light)]">Small breed</span>
-                  <span className="font-bold text-[var(--text)]">₹600/day</span>
-                </div>
-                <div className="flex items-center justify-between">
-                  <span className="text-[var(--text-light)]">Medium breed</span>
-                  <span className="font-bold text-[var(--text)]">₹800/day</span>
-                </div>
-                <div className="flex items-center justify-between">
-                  <span className="text-[var(--text-light)]">Large breed</span>
-                  <span className="font-bold text-[var(--text)]">₹1200/day</span>
-                </div>
+              <div className="mb-4">
+                <span className="text-4xl font-extrabold text-[var(--text)]">₹600-1200</span>
+                <span className="text-[var(--text-light)]"> per day</span>
               </div>
               <ul className="space-y-3 mb-6">
                 {["Spacious room", "2 meals + treats", "Daily walks & playtime", "24/7 supervision", "Daily photo updates"].map((feature, i) => (
@@ -290,7 +280,7 @@ export default function Home() {
                 ))}
               </ul>
               <Link
-                href="/book"
+                href="/book?pet=dog"
                 className="block text-center py-3 rounded-full font-bold transition-all hover:scale-105 bg-[var(--primary)] text-white"
               >
                 Book Now
@@ -390,10 +380,9 @@ export default function Home() {
       <footer className="py-12 px-4 bg-[var(--text)]">
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            <div className="flex items-center gap-2">
-              <PawIcon className="w-8 h-8 text-[var(--primary)]" />
-              <span className="text-2xl font-bold text-white">Pet Heaven</span>
-            </div>
+            <Link href="/">
+              <Image src="/logo.png" alt="Pet Heaven" width={120} height={48} className="h-12 w-auto" />
+            </Link>
             <div className="flex items-center gap-6 text-white/80">
               <a href="#services" className="hover:text-[var(--primary)] transition-colors">Services</a>
               <a href="#pricing" className="hover:text-[var(--primary)] transition-colors">Pricing</a>

@@ -1,7 +1,9 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 
 // Note: Metadata export doesn't work in client components
 // SEO is handled via parent layout
@@ -41,11 +43,14 @@ const dogSizes = [
 ];
 
 export default function BookPage() {
+  const searchParams = useSearchParams();
+  const petParam = searchParams.get("pet");
+
   const [formData, setFormData] = useState({
     ownerName: "",
     phone: "",
     petName: "",
-    petType: "dog",
+    petType: petParam === "cat" ? "cat" : "dog",
     dogSize: "small",
     checkIn: "",
     checkOut: "",
@@ -56,6 +61,12 @@ export default function BookPage() {
   useEffect(() => {
     setToday(new Date().toISOString().split("T")[0]);
   }, []);
+
+  useEffect(() => {
+    if (petParam === "cat" || petParam === "dog") {
+      setFormData((prev) => ({ ...prev, petType: petParam }));
+    }
+  }, [petParam]);
 
   const WHATSAPP_NUMBER = "917483672748";
 
@@ -134,9 +145,8 @@ Sent from Pet Heaven Website 🏠💕`;
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[var(--background)]/90 backdrop-blur-md border-b border-[var(--primary)]/20">
         <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2">
-            <PawIcon className="w-8 h-8 text-[var(--primary)]" />
-            <span className="text-2xl font-bold text-[var(--text)]">Pet Heaven</span>
+          <Link href="/" className="flex items-center">
+            <Image src="/logo.png" alt="Pet Heaven" width={140} height={56} className="h-14 w-auto" />
           </Link>
           <Link href="/" className="text-[var(--text)] hover:text-[var(--primary)] transition-colors font-semibold">
             ← Back to Home
@@ -375,13 +385,18 @@ Sent from Pet Heaven Website 🏠💕`;
       {/* Footer */}
       <footer className="py-8 px-4 bg-[var(--text)]">
         <div className="max-w-6xl mx-auto text-center">
-          <div className="flex flex-col items-center gap-2 text-white/60 text-sm">
-            <div className="flex items-center gap-2">
-              <span>Made with</span>
-              <HeartIcon className="w-4 h-4 text-[var(--primary)]" />
-              <span>for pets in Bangalore</span>
+          <div className="flex flex-col items-center gap-4">
+            <Link href="/">
+              <Image src="/logo.png" alt="Pet Heaven" width={100} height={40} className="h-10 w-auto" />
+            </Link>
+            <div className="flex flex-col items-center gap-2 text-white/60 text-sm">
+              <div className="flex items-center gap-2">
+                <span>Made with</span>
+                <HeartIcon className="w-4 h-4 text-[var(--primary)]" />
+                <span>for pets in Bangalore</span>
+              </div>
+              <span>📍 Bangalore, Karnataka</span>
             </div>
-            <span>📍 Bangalore, Karnataka</span>
           </div>
         </div>
       </footer>

@@ -3,6 +3,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Pet Heaven | Loving Pet Boarding in Bangalore",
+  icons: {
+    icon: "/favicon.png",
+    apple: "/favicon.png",
+  },
   description: "We're not a business, we're pet lovers in Bangalore! Pet Heaven offers loving home boarding for dogs and cats. Your furry friends get personal care, cuddles, and a cozy stay while you're away.",
   keywords: "pet boarding Bangalore, dog boarding Bangalore, cat boarding Bangalore, pet sitting Bangalore, pet care Bangalore, home boarding Bangalore, dog daycare Bangalore, cat daycare Bangalore, pet hotel Bangalore, loving pet care Bengaluru",
   authors: [{ name: "Pet Heaven" }],
@@ -130,9 +134,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link rel="canonical" href="https://petheaven.in" />
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <script
+                <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
