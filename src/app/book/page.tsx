@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 
 // Note: Metadata export doesn't work in client components
@@ -50,6 +50,12 @@ export default function BookPage() {
     checkIn: "",
     checkOut: "",
   });
+
+  const [today, setToday] = useState("");
+
+  useEffect(() => {
+    setToday(new Date().toISOString().split("T")[0]);
+  }, []);
 
   const WHATSAPP_NUMBER = "917483672748";
 
@@ -310,7 +316,7 @@ Sent from Pet Heaven Website 🏠💕`;
                       value={formData.checkIn}
                       onChange={handleChange}
                       className="cute-input"
-                      min={new Date().toISOString().split("T")[0]}
+                      min={today}
                       required
                     />
                   </div>
@@ -322,7 +328,7 @@ Sent from Pet Heaven Website 🏠💕`;
                       value={formData.checkOut}
                       onChange={handleChange}
                       className="cute-input"
-                      min={formData.checkIn || new Date().toISOString().split("T")[0]}
+                      min={formData.checkIn || today}
                       required
                     />
                   </div>
