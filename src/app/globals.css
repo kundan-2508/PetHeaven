@@ -16,19 +16,6 @@
   --warning: #FFE5A0;
 }
 
-@theme inline {
-  --color-primary: var(--primary);
-  --color-primary-dark: var(--primary-dark);
-  --color-secondary: var(--secondary);
-  --color-secondary-dark: var(--secondary-dark);
-  --color-accent: var(--accent);
-  --color-accent-dark: var(--accent-dark);
-  --color-background: var(--background);
-  --color-background-alt: var(--background-alt);
-  --color-text: var(--text);
-  --color-text-light: var(--text-light);
-  --font-sans: 'Nunito', sans-serif;
-}
 
 * {
   box-sizing: border-box;
