@@ -89,7 +89,7 @@ export default function Loading() {
 
       {/* Loading bar */}
       <div className="w-48 h-2 bg-[var(--secondary)]/30 rounded-full overflow-hidden mb-6">
-        <div className="h-full bg-gradient-to-r from-[var(--primary)] via-[var(--accent)] to-[var(--secondary)] rounded-full animate-loading-bar"></div>
+        <div className="h-full bg-gradient-to-r from-[var(--primary)] via-[var(--accent)] to-[var(--secondary)] rounded-full loading-bar-animation"></div>
       </div>
 
       {/* Text */}
@@ -99,17 +99,6 @@ export default function Loading() {
       <p className="text-base text-[var(--text-light)] mt-2">
         {message.subtitle}
       </p>
-
-      <style jsx>{`
-        @keyframes loading-bar {
-          0% { width: 0%; margin-left: 0%; }
-          50% { width: 60%; margin-left: 20%; }
-          100% { width: 0%; margin-left: 100%; }
-        }
-        .animate-loading-bar {
-          animation: loading-bar 1.5s ease-in-out infinite;
-        }
-      `}</style>
     </div>
   );
 }
