@@ -1,12 +1,9 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
-
-// Note: Metadata export doesn't work in client components
-// SEO is handled via parent layout
 
 function PawIcon({ className = "" }: { className?: string }) {
   return (
@@ -42,7 +39,7 @@ const dogSizes = [
   { value: "large", label: "Large Breed", price: 1200, description: "Labrador, German Shepherd, etc." },
 ];
 
-export default function BookPage() {
+function BookPageContent() {
   const searchParams = useSearchParams();
   const petParam = searchParams.get("pet");
 
@@ -401,5 +398,13 @@ Sent from Pet Heaven Website 🏠💕`;
         </div>
       </footer>
     </div>
+  );
+}
+
+export default function BookPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-[var(--background)] flex items-center justify-center">Loading...</div>}>
+      <BookPageContent />
+    </Suspense>
   );
 }
